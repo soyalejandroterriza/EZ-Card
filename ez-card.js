@@ -1,4 +1,4 @@
-console.info("%c EZ CARD %c V.1.0 ", 
+console.info("%c EZ CARD %c V.1.0.1 ", 
   "color: white; background: #03a9f4; font-weight: bold; padding: 2px 0 2px 4px; border-radius: 4px 0 0 4px;",
   "color: white; background: #4caf50; font-weight: bold; padding: 2px 4px 2px 0; border-radius: 0 4px 4px 0;"
 );
@@ -232,6 +232,7 @@ class EzCard extends HTMLElement {
         
         const card = this.shadowRoot.querySelector(".card-container");
         let isLongPress = false;
+        let isPressed = false;
         let pressTimer = null;
         let startX = 0;
         let startY = 0;
@@ -241,9 +242,16 @@ class EzCard extends HTMLElement {
             pressTimer = null;
         };
 
+        const cancelPress = () => {
+            cancelLongPress();
+            isPressed = false;
+        };
+
         const handleStart = (e) => {
+            if (e.button !== undefined && e.button !== 0) return;
             cancelLongPress();
             isLongPress = false;
+            isPressed = true;
             
             const clientX = e.touches ? e.touches[0].clientX : e.clientX;
             const clientY = e.touches ? e.touches[0].clientY : e.clientY;
@@ -272,10 +280,12 @@ class EzCard extends HTMLElement {
 
         const handleEnd = (e) => {
             cancelLongPress();
-            
-            if (isLongPress) {
+
+            if (!isPressed || isLongPress) {
+                isPressed = false;
                 return;
             }
+            isPressed = false;
 
             this._toggleLight();
         };
@@ -283,8 +293,8 @@ class EzCard extends HTMLElement {
         card.addEventListener("pointerdown", handleStart);
         card.addEventListener("pointermove", handleMove);
         card.addEventListener("pointerup", handleEnd);
-        card.addEventListener("pointercancel", cancelLongPress);
-        card.addEventListener("pointerleave", cancelLongPress);
+        card.addEventListener("pointercancel", cancelPress);
+        card.addEventListener("pointerleave", cancelPress);
         
         card.addEventListener("touchstart", (e) => {
         }, { passive: true });
@@ -294,9 +304,6 @@ class EzCard extends HTMLElement {
         });
     }
 
-    disconnectedCallback() {
-        this._eventsAttached = false;
-    }
 
     _fireMoreInfo() {
         const entityId = this.config.entity;
@@ -464,7 +471,9 @@ class EzCard extends HTMLElement {
         if (!isOn || isUnavailable) {
             cardEl.style.background = "var(--off-background-colour)";
             const offBgVal = getComputedStyle(this).getPropertyValue('--off-background-colour').trim();
-            const textColour = this._getTextColourForBackground(offBgVal) === 'white' ? '#ffffff' : 'var(--off-text-colour)';
+            const textColour = this.config.off_colours
+                ? 'var(--off-text-colour)'
+                : (this._getTextColourForBackground(offBgVal) === 'white' ? '#ffffff' : 'var(--off-text-colour)');
 
             nameEl.style.color = textColour;
             if (iconEl) iconEl.style.color = textColour;
@@ -493,6 +502,8 @@ class EzCard extends HTMLElement {
                 } else {
                     cardContainer.style.boxShadow = `0 0 24px 8px ${primaryColour}40`.replace("rgb", "rgba").replace(")", ", 0.3)");
                 }
+            } else {
+                cardContainer.style.boxShadow = "none";
             }
         }
 
@@ -608,7 +619,7 @@ class EzCardEditor extends HTMLElement {
                      <ha-switch class="horizontal-center-switch"></ha-switch>
                 </ha-formfield>
             </div>
-            <div class="editor-version">v.1.0</div>
+            <div class="editor-version">v.1.0.1</div>
             <style>
                 .card-config { display: flex; flex-direction: column; gap: 16px; padding: 16px; }
                 ha-textfield, ha-entity-picker { display: block; }
