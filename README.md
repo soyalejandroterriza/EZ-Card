@@ -10,7 +10,7 @@ Una tarjeta limpia, simple y altamente personalizable para luces o botones en lo
 <table>
   <tr>
     <td width="60%" align="center" valign="middle">
-      <img src="Screenshots/Screenshot_1.png" alt="Muestra de EZ Card 1" />
+      <img src="https://raw.githubusercontent.com/terrizzza/EZ-Card/main/Screenshots/Screenshot_1.png" alt="Muestra de EZ Card 1" />
     </td>
     <td width="40%" valign="top">
       <h3>Índice</h3>
@@ -46,8 +46,8 @@ Una tarjeta limpia, simple y altamente personalizable para luces o botones en lo
 ## Capturas de Pantalla
 
 <p align="center">
-  <img src="Screenshots/Screenshot_2.png" alt="Muestra de EZ Card 2" width="48%" />
-  <img src="Screenshots/Screenshot_3.png" alt="Muestra de EZ Card 3" width="48%" />
+  <img src="https://raw.githubusercontent.com/terrizzza/EZ-Card/main/Screenshots/Screenshot_2.png" alt="Muestra de EZ Card 2" width="48%" />
+  <img src="https://raw.githubusercontent.com/terrizzza/EZ-Card/main/Screenshots/Screenshot_3.png" alt="Muestra de EZ Card 3" width="48%" />
 </p>
 
 <a name="instalación"></a>

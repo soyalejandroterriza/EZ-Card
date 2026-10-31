@@ -7,7 +7,7 @@ A clean, simple, and highly customizable card for lights or buttons for Home Ass
 <table>
   <tr>
     <td width="60%" align="center" valign="middle">
-      <img src="Screenshots/Screenshot_1.png" alt="EZ Card Showcase 1" />
+      <img src="https://raw.githubusercontent.com/terrizzza/EZ-Card/main/Screenshots/Screenshot_1.png" alt="EZ Card Showcase 1" />
     </td>
     <td width="40%" valign="top">
       <h3>Table of Contents</h3>
@@ -42,8 +42,8 @@ A clean, simple, and highly customizable card for lights or buttons for Home Ass
 ## Screenshots
 
 <p align="center">
-  <img src="Screenshots/Screenshot_2.png" alt="EZ Card Mockup 2" width="48%" />
-  <img src="Screenshots/Screenshot_3.png" alt="EZ Card Mockup 3" width="48%" />
+  <img src="https://raw.githubusercontent.com/terrizzza/EZ-Card/main/Screenshots/Screenshot_2.png" alt="EZ Card Mockup 2" width="48%" />
+  <img src="https://raw.githubusercontent.com/terrizzza/EZ-Card/main/Screenshots/Screenshot_3.png" alt="EZ Card Mockup 3" width="48%" />
 </p>
 
 <a name="installation"></a>
