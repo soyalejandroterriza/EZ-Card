@@ -1,7 +1,7 @@
 # EZ Card
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
-![Installations](https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=Installations&suffix=%20installs&cacheSeconds=15600&style=for-the-badge&url=https://analytics.home-assistant.io/custom_integrations.json&query=$.panda_pwr.total)
+![Downloads](https://img.shields.io/github/downloads/terrizzza/EZ-Card/total?color=41BDF5&logo=home-assistant&label=Downloads&style=for-the-badge)
 
 🇬🇧 **[Read in English](README_en.md)**
 
