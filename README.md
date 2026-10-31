@@ -1,5 +1,8 @@
 # EZ Card
 
+[![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
+![Installations](https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=Installations&suffix=%20installs&cacheSeconds=15600&style=for-the-badge&url=https://analytics.home-assistant.io/custom_integrations.json&query=$.panda_pwr.total)
+
 🇬🇧 **[Read in English](README_en.md)**
 
 Una tarjeta limpia, simple y altamente personalizable para luces o botones en los paneles de control de Lovelace en Home Assistant.
