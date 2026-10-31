@@ -1,7 +1,11 @@
-# EZ Card
-
+[![Downloads][downloads-shield]][releases]
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
-![Downloads](https://img.shields.io/github/downloads/terrizzza/EZ-Card/total?color=41BDF5&logo=home-assistant&label=Downloads&style=for-the-badge)
+[![GitHub Release][releases-shield]][releases]
+[![GitHub Activity][commits-shield]][commits]
+[![License][license-shield]](LICENSE)
+[![Project Maintenance][maintenance-shield]][maintainer]
+
+# EZ Card
 
 🇬🇧 **[Read in English](README_en.md)**
 
@@ -51,24 +55,43 @@ Una tarjeta limpia, simple y altamente personalizable para luces o botones en lo
 </p>
 
 <a name="instalación"></a>
-## Instalación
+## **Instalación**
 
-### Vía HACS (Recomendado)
+### **Opción 1: Vía HACS (Recomendado)**
 
-1. Abre **HACS** en tu interfaz de Home Assistant.
-2. Haz clic en la sección **Frontend** (Interfaz de usuario).
-3. Haz clic en los tres puntos de la esquina superior derecha y selecciona **Repositorios personalizados** (Custom repositories).
-4. Pega la URL de tu repositorio:
+1. Abre **HACS** en tu Home Assistant.
+2. Haz clic en los tres puntos de arriba a la derecha y selecciona **Repositorios personalizados**.
+3. Pega la URL del repositorio:
    ```text
-   https://github.com/soyalejandroterriza/EZ-Card
+   https://github.com/terrizzza/EZ-Card
    ```
-5. Selecciona **Panel de control** (o **Lovelace**) como categoría y haz clic en **Añadir**.
-6. Busca la tarjeta **EZ Card** recién añadida, haz clic en ella y selecciona **Descargar**.
+4. Selecciona **Dashboard** como tipo y haz clic en **Añadir**.
+5. Busca **EZ Card**, haz clic en ella y selecciona **Descargar**.
+6. Recarga el navegador (Ctrl/Cmd + Shift + R).
+
+---
+
+### **Opción 2: Instalación Manual**
+
+1. Descarga `ez-card.js` desde la [última release][releases].
+2. Cópialo en la carpeta `www` de tu configuración de Home Assistant (la misma donde está `configuration.yaml`). Si no existe, créala.
+3. Ve a **Ajustes** → **Paneles de control** → ⋮ → **Recursos** y añade:
+   ```text
+   /local/ez-card.js
+   ```
+   como **Módulo JavaScript**.
+4. Recarga el navegador (Ctrl/Cmd + Shift + R).
+
+---
 
 <a name="configuración"></a>
 ## Configuración
 
 La tarjeta se puede configurar visualmente usando el editor de tarjetas de Home Assistant, o manualmente usando YAML:
+
+> [!TIP]
+> Lo más fácil es usar el editor visual: añade una tarjeta nueva y busca **EZ Card**.
+
 
 | Parámetro | Tipo | Descripción | Por Defecto |
 | :--- | :--- | :--- | :--- |
@@ -147,3 +170,18 @@ off_colours:
   background: "rgba(25, 25, 25, 0.45)"
   text: "#ffffff"
 ```
+
+## ¡Las contribuciones son bienvenidas!
+
+Si encuentras un fallo o tienes una idea, abre un [issue](https://github.com/terrizzza/EZ-Card/issues).
+
+***
+
+[downloads-shield]: https://img.shields.io/github/downloads/terrizzza/EZ-Card/total?color=41BDF5&logo=home-assistant&label=Downloads&style=for-the-badge
+[releases-shield]: https://img.shields.io/github/release/terrizzza/EZ-Card.svg?style=for-the-badge
+[releases]: https://github.com/terrizzza/EZ-Card/releases
+[commits-shield]: https://img.shields.io/github/commit-activity/y/terrizzza/EZ-Card.svg?style=for-the-badge
+[commits]: https://github.com/terrizzza/EZ-Card/commits/main
+[license-shield]: https://img.shields.io/github/license/terrizzza/EZ-Card.svg?style=for-the-badge
+[maintenance-shield]: https://img.shields.io/badge/maintainer-%40terrizzza-blue.svg?style=for-the-badge
+[maintainer]: https://github.com/terrizzza

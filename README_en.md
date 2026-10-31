@@ -1,3 +1,10 @@
+[![Downloads][downloads-shield]][releases]
+[![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
+[![GitHub Release][releases-shield]][releases]
+[![GitHub Activity][commits-shield]][commits]
+[![License][license-shield]](LICENSE)
+[![Project Maintenance][maintenance-shield]][maintainer]
+
 # EZ Card
 
 🇪🇸 **[Leer en Español](README.md)**
@@ -47,24 +54,43 @@ A clean, simple, and highly customizable card for lights or buttons for Home Ass
 </p>
 
 <a name="installation"></a>
-## Installation
+## **Installation**
 
-### Via HACS (Recommended)
+### **Option 1: Installation via HACS (Recommended)**
 
-1. Open **HACS** in your Home Assistant interface.
-2. Click on the **Frontend** section.
-3. Click the three dots in the top-right corner and select **Custom repositories**.
-4. Paste your repository URL:
+1. Open **HACS** in your Home Assistant.
+2. Click the three dots in the top-right corner and select **Custom repositories**.
+3. Paste the repository URL:
    ```text
-   https://github.com/soyalejandroterriza/EZ-Card
+   https://github.com/terrizzza/EZ-Card
    ```
-5. Select **Dashboard** (or **Lovelace**) as the category and click **Add**.
-6. Find the newly added **EZ Card** card, click on it, and select **Download**.
+4. Select **Dashboard** as the type and click **Add**.
+5. Find **EZ Card**, click on it and select **Download**.
+6. Hard-refresh your browser (Ctrl/Cmd + Shift + R).
+
+---
+
+### **Option 2: Manual Installation**
+
+1. Download `ez-card.js` from the [latest release][releases].
+2. Copy it into the `www` folder of your Home Assistant configuration directory (where `configuration.yaml` lives). Create it if it doesn't exist.
+3. Go to **Settings** → **Dashboards** → ⋮ → **Resources** and add:
+   ```text
+   /local/ez-card.js
+   ```
+   as a **JavaScript module**.
+4. Hard-refresh your browser (Ctrl/Cmd + Shift + R).
+
+---
 
 <a name="configuration"></a>
 ## Configuration
 
 The card can be configured visually using the Home Assistant card editor, or manually via YAML:
+
+> [!TIP]
+> The easiest way is the visual editor: add a new card and search for **EZ Card**.
+
 
 | Parameter | Type | Description | Default |
 | :--- | :--- | :--- | :--- |
@@ -143,3 +169,18 @@ off_colours:
   background: "rgba(25, 25, 25, 0.4)"
   text: "#ffffff"
 ```
+
+## Contributions are welcome!
+
+Found a bug or have an idea? Open an [issue](https://github.com/terrizzza/EZ-Card/issues).
+
+***
+
+[downloads-shield]: https://img.shields.io/github/downloads/terrizzza/EZ-Card/total?color=41BDF5&logo=home-assistant&label=Downloads&style=for-the-badge
+[releases-shield]: https://img.shields.io/github/release/terrizzza/EZ-Card.svg?style=for-the-badge
+[releases]: https://github.com/terrizzza/EZ-Card/releases
+[commits-shield]: https://img.shields.io/github/commit-activity/y/terrizzza/EZ-Card.svg?style=for-the-badge
+[commits]: https://github.com/terrizzza/EZ-Card/commits/main
+[license-shield]: https://img.shields.io/github/license/terrizzza/EZ-Card.svg?style=for-the-badge
+[maintenance-shield]: https://img.shields.io/badge/maintainer-%40terrizzza-blue.svg?style=for-the-badge
+[maintainer]: https://github.com/terrizzza
